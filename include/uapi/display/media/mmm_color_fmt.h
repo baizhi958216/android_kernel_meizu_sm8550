@@ -1,1 +1,1 @@
-../../../../../m2391-modules/qcom/opensource/display-drivers/include/uapi/display/media/mmm_color_fmt.h
+../../../../../sm8550-modules/qcom/opensource/display-drivers/include/uapi/display/media/mmm_color_fmt.h
